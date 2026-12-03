@@ -13,7 +13,7 @@ Este documento reúne a pesquisa e a proposta conceitual do Centro Inteligente d
 **Grupo:** 24  
 **Repositório:** `https://github.com/broislerdev/Enterprise-Challenge---Sprint-1---Motiva`
 
----
+
 
 ## 1. Contexto e problema
 
