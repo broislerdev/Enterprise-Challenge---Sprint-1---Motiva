@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+<defs>
+  <style>
+    .bg{fill:#f7f8fa}.box{fill:#fff;stroke:#344054;stroke-width:2;rx:18}
+    .input{fill:#eaf2ff;stroke:#3569b7;stroke-width:2;rx:16}
+    .process{fill:#eef8f1;stroke:#39835a;stroke-width:2;rx:16}
+    .decision{fill:#fff4e5;stroke:#b76e16;stroke-width:2;rx:16}
+    .output{fill:#f3edff;stroke:#7654ad;stroke-width:2;rx:16}
+    .title{font:700 32px Arial,sans-serif;fill:#172b4d}
+    .h{font:700 21px Arial,sans-serif;fill:#172b4d}
+    .t{font:16px Arial,sans-serif;fill:#344054}
+    .small{font:14px Arial,sans-serif;fill:#475467}
+    .arrow{stroke:#667085;stroke-width:3;fill:none;marker-end:url(#arr)}
+  </style>
+  <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#667085"/></marker>
+</defs>
+<rect class="bg" width="1400" height="900"/>
+<text x="700" y="55" text-anchor="middle" class="title">Arquitetura conceitual do CMA</text>
+<text x="700" y="88" text-anchor="middle" class="small">Fluxo de dados até o diagnóstico e apoio à decisão de manutenção</text>
+
+<rect x="70" y="145" width="360" height="155" class="input"/>
+<text x="250" y="180" text-anchor="middle" class="h">1. Aquisição de dados</text>
+<text x="95" y="216" class="t">• Cadastro dos equipamentos</text>
+<text x="95" y="243" class="t">• Sensores, alarmes e inspeções</text>
+<text x="95" y="270" class="t">• Ordens de serviço e histórico</text>
+
+<rect x="520" y="145" width="360" height="155" class="input"/>
+<text x="700" y="180" text-anchor="middle" class="h">2. Validação e integração</text>
+<text x="545" y="216" class="t">• Padronização dos registros</text>
+<text x="545" y="243" class="t">• Verificação de campos e datas</text>
+<text x="545" y="270" class="t">• Identificação de duplicidades</text>
+
+<rect x="970" y="145" width="360" height="155" class="process"/>
+<text x="1150" y="180" text-anchor="middle" class="h">3. Armazenamento</text>
+<text x="995" y="216" class="t">• Cadastro único dos ativos</text>
+<text x="995" y="243" class="t">• Histórico de eventos</text>
+<text x="995" y="270" class="t">• Leituras e manutenções</text>
+
+<path d="M430 222 H510" class="arrow"/><path d="M880 222 H960" class="arrow"/>
+
+<rect x="970" y="390" width="360" height="170" class="process"/>
+<text x="1150" y="425" text-anchor="middle" class="h">4. Processamento</text>
+<text x="995" y="462" class="t">• Cálculo do índice de saúde</text>
+<text x="995" y="489" class="t">• MTBF, MTTR e disponibilidade</text>
+<text x="995" y="516" class="t">• Tendências e validação dos dados</text>
+
+<rect x="520" y="390" width="360" height="170" class="decision"/>
+<text x="700" y="425" text-anchor="middle" class="h">5. Diagnóstico e decisão</text>
+<text x="545" y="462" class="t">• Condição do equipamento</text>
+<text x="545" y="489" class="t">• Criticidade e risco</text>
+<text x="545" y="516" class="t">• Prioridade e ação recomendada</text>
+
+<path d="M1150 300 V380" class="arrow"/><path d="M970 475 H890" class="arrow"/>
+
+<rect x="70" y="390" width="360" height="170" class="output"/>
+<text x="250" y="425" text-anchor="middle" class="h">6. Painel operacional</text>
+<text x="95" y="462" class="t">• Indicadores e tendências</text>
+<text x="95" y="489" class="t">• Comparação dos índices</text>
+<text x="95" y="516" class="t">• Mapa, alertas e histórico</text>
+<path d="M520 475 H440" class="arrow"/>
+
+<rect x="220" y="665" width="960" height="135" class="box"/>
+<text x="700" y="704" text-anchor="middle" class="h">Rastreabilidade e supervisão humana</text>
+<text x="700" y="740" text-anchor="middle" class="t">Cada alerta deve indicar os dados, a regra e os indicadores que justificaram a classificação.</text>
+<text x="700" y="770" text-anchor="middle" class="t">A recomendação apoia a equipe responsável; a decisão de intervenção permanece sujeita à avaliação técnica.</text>
+<path d="M250 560 V650" class="arrow"/><path d="M700 560 V650" class="arrow"/><path d="M1150 560 V650" class="arrow"/>
+</svg>
